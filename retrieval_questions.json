@@ -1,0 +1,648 @@
+[
+ {
+  "question": "How often must KYC be updated for high-risk customers?",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "42",
+    "text": "once in every two years for high-risk"
+   }
+  ]
+ },
+ {
+  "question": "What is an officially valid document?",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "5",
+    "text": "means the passport, the driving licence"
+   }
+  ]
+ },
+ {
+  "question": "Who is a beneficial owner of a company?",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "5",
+    "text": "more than 10 percent of the shares"
+   }
+  ]
+ },
+ {
+  "question": "What are the rules for accounts of politicians?",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "45",
+    "text": "obtain approval to open an account for a PEP"
+   }
+  ]
+ },
+ {
+  "question": "What is the loan limit for accounts opened with Aadhaar OTP?",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "25",
+    "text": "shall not exceed ₹60,000"
+   }
+  ]
+ },
+ {
+  "question": "How long should transaction records be kept?",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "47",
+    "text": "for at least five years from the date"
+   }
+  ]
+ },
+ {
+  "question": "What documents are needed to open a company account?",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "33",
+    "text": "Memorandum and Articles of Association"
+   }
+  ]
+ },
+ {
+  "question": "Which documents does a partnership firm submit?",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "34",
+    "text": "Partnership deed"
+   }
+  ]
+ },
+ {
+  "question": "What documents does a trust need?",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "35",
+    "text": "Trust deed"
+   }
+  ]
+ },
+ {
+  "question": "Proof of business for a sole proprietor",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "31",
+    "text": "Udyam Registration Certificate"
+   }
+  ]
+ },
+ {
+  "question": "Can a customer without documents open a small account?",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "28",
+    "text": "shall obtain a self-attested photograph"
+   }
+  ]
+ },
+ {
+  "question": "Where must V-CIP recordings be stored?",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "27",
+    "text": "system located in India"
+   }
+  ]
+ },
+ {
+  "question": "How soon must KYC records be uploaded to CKYCR?",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "63",
+    "text": "within 10 days of commencement"
+   }
+  ]
+ },
+ {
+  "question": "Can we tell the customer their risk category?",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "20",
+    "text": "shall not reveal this information to the customer"
+   }
+  ]
+ },
+ {
+  "question": "Who cannot be nominated as the Designated Director?",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "14",
+    "text": "shall not nominate the Principal Officer"
+   }
+  ]
+ },
+ {
+  "question": "What is a money mule?",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "65",
+    "text": "which are used to launder the proceeds"
+   }
+  ]
+ },
+ {
+  "question": "What information must accompany a cross-border wire transfer?",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "69",
+    "text": "name of the originator;"
+   }
+  ]
+ },
+ {
+  "question": "Is Aadhaar mandatory for KYC?",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "23",
+    "text": "Aadhaar number is not mandatory"
+   }
+  ]
+ },
+ {
+  "question": "When can customer information be disclosed to others?",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "61",
+    "text": "Where disclosure is under compulsion of law"
+   }
+  ]
+ },
+ {
+  "question": "How often should the money laundering risk assessment be reviewed?",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "10",
+    "text": "review it at least annually"
+   }
+  ]
+ },
+ {
+  "question": "What happens if an existing customer does not submit PAN?",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "43",
+    "text": "temporarily cease operations in the account until"
+   }
+  ]
+ },
+ {
+  "question": "DARPAN portal registration",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "48",
+    "text": "DARPAN Portal of NITI"
+   }
+  ]
+ },
+ {
+  "question": "Form 61B FATCA reporting",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "64",
+    "text": "uploading the Form 61B"
+   }
+  ]
+ },
+ {
+  "question": "How are funds unfrozen if a person was wrongly frozen under UAPA?",
+  "evidence": [
+   {
+    "part": "Annex I",
+    "paragraph": "11",
+    "text": "has been inadvertently frozen, they shall move"
+   }
+  ]
+ },
+ {
+  "question": "What does shell bank mean?",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "5",
+    "text": "no physical presence in the country"
+   }
+  ]
+ },
+ {
+  "question": "Definition of walk-in customer",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "5",
+    "text": "does not have an account-based relationship"
+   }
+  ]
+ },
+ {
+  "question": "What counts as a suspicious transaction?",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "5",
+    "text": "unusual or unjustified complexity"
+   }
+  ]
+ },
+ {
+  "question": "Who is the Principal Officer?",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "5",
+    "text": "responsible for furnishing information as per rule 8"
+   }
+  ]
+ },
+ {
+  "question": "Are non-profit customers defined somewhere?",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "5",
+    "text": "constituted for religious or charitable purposes"
+   }
+  ]
+ },
+ {
+  "question": "Can we outsource KYC compliance decisions?",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "13",
+    "text": "does not outsource the decision-making"
+   }
+  ]
+ },
+ {
+  "question": "What should we do if checking a customer might tip them off?",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "19",
+    "text": "will tip off the customer"
+   }
+  ]
+ },
+ {
+  "question": "How many reminders must be sent before KYC is due?",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "42",
+    "text": "at least three advance intimations"
+   }
+  ]
+ },
+ {
+  "question": "How do we handle a change of address during KYC update?",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "42",
+    "text": "self-declaration of the new address"
+   }
+  ]
+ },
+ {
+  "question": "How old can the Aadhaar XML file be for video KYC?",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "27",
+    "text": "not older than three working days"
+   }
+  ]
+ },
+ {
+  "question": "Are customers onboarded remotely treated as high risk?",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "44",
+    "text": "categorise such customers as high-risk"
+   }
+  ]
+ },
+ {
+  "question": "How often is customer risk category reviewed?",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "41",
+    "text": "at least once in every six months"
+   }
+  ]
+ },
+ {
+  "question": "What staff training is required?",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "72",
+    "text": "on-going employee training programme"
+   }
+  ]
+ },
+ {
+  "question": "Can an account be restricted just because an STR was filed?",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "51",
+    "text": "merely on the basis of the STR"
+   }
+  ]
+ },
+ {
+  "question": "Which sanctions lists must be checked every day?",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "54",
+    "text": "on a daily basis"
+   }
+  ]
+ },
+ {
+  "question": "Does the customer have to blink during video KYC?",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "27",
+    "text": "blinking of eyes"
+   }
+  ],
+  "known_gap": true
+ },
+ {
+  "question": "What conditions apply to accounts opened with Aadhaar OTP e-KYC?",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "25",
+    "text": "shall give specific consent"
+   },
+   {
+    "part": "Directions",
+    "paragraph": "25",
+    "text": "shall not exceed Rupees One Lakh"
+   },
+   {
+    "part": "Directions",
+    "paragraph": "25",
+    "text": "shall not exceed ₹60,000"
+   },
+   {
+    "part": "Directions",
+    "paragraph": "25",
+    "text": "to operate for more than one year"
+   },
+   {
+    "part": "Directions",
+    "paragraph": "25",
+    "text": "shall obtain declaration from the customer to the effect"
+   }
+  ]
+ },
+ {
+  "question": "How is KYC updated when an individual's details change or stay the same?",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "42",
+    "text": "In case of no change in the KYC information, the NBFC shall obtain a self-declaration from the customer"
+   },
+   {
+    "part": "Directions",
+    "paragraph": "42",
+    "text": "In case of a change only in the address details"
+   }
+  ]
+ },
+ {
+  "question": "What are the security requirements for V-CIP infrastructure?",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "27",
+    "text": "end-to-end encryption of data between customer"
+   },
+   {
+    "part": "Directions",
+    "paragraph": "27",
+    "text": "connection from IP addresses outside India"
+   },
+   {
+    "part": "Directions",
+    "paragraph": "27",
+    "text": "face liveness / spoof detection"
+   },
+   {
+    "part": "Directions",
+    "paragraph": "27",
+    "text": "Vulnerability Assessment, Penetration testing"
+   }
+  ]
+ },
+ {
+  "question": "When must an NBFC identify a customer?",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "21",
+    "text": "Commencement of an account-based relationship with the customer"
+   },
+   {
+    "part": "Directions",
+    "paragraph": "21",
+    "text": "for a person who is not an account holder"
+   },
+   {
+    "part": "Directions",
+    "paragraph": "21",
+    "text": "intentionally structuring a transaction"
+   }
+  ]
+ },
+ {
+  "question": "What is the 50,000 rupee threshold for walk-in customers and due diligence?",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "21",
+    "text": "i.e., a walk-in customer, where the amount involved"
+   },
+   {
+    "part": "Directions",
+    "paragraph": "22",
+    "text": "an occasional transaction of an amount equal to or exceeding ₹50,000"
+   },
+   {
+    "part": "Directions",
+    "paragraph": "5",
+    "text": "occasional transaction of an amount equal to or exceeding ₹50,000"
+   }
+  ]
+ },
+ {
+  "question": "What must the ordering, intermediary and beneficiary NBFC do in a wire transfer?",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "69",
+    "text": "The ordering NBFC shall ensure that all cross-border"
+   },
+   {
+    "part": "Directions",
+    "paragraph": "69",
+    "text": "processing an intermediary element of a chain"
+   },
+   {
+    "part": "Directions",
+    "paragraph": "69",
+    "text": "Beneficiary NBFC shall take reasonable measures"
+   }
+  ]
+ },
+ {
+  "question": "What ownership percentage makes someone a beneficial owner of a company, partnership, association or trust?",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "5",
+    "text": "10 percent of the shares"
+   },
+   {
+    "part": "Directions",
+    "paragraph": "5",
+    "text": "10 percent of capital or profits of the partnership"
+   },
+   {
+    "part": "Directions",
+    "paragraph": "5",
+    "text": "15 percent of the property"
+   },
+   {
+    "part": "Directions",
+    "paragraph": "5",
+    "text": "beneficiaries with 10 percent or more interest"
+   }
+  ]
+ },
+ {
+  "question": "What extra checks apply to non-face-to-face customer onboarding?",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "44",
+    "text": "alternate mobile numbers shall not be linked"
+   },
+   {
+    "part": "Directions",
+    "paragraph": "44",
+    "text": "First transaction in such accounts shall be a credit"
+   },
+   {
+    "part": "Directions",
+    "paragraph": "44",
+    "text": "categorise such customers as high-risk"
+   }
+  ]
+ },
+ {
+  "question": "How are the assets of designated persons found and frozen under UAPA?",
+  "evidence": [
+   {
+    "part": "Annex I",
+    "paragraph": "5",
+    "text": "run a check on the given parameters on a daily basis"
+   },
+   {
+    "part": "Annex I",
+    "paragraph": "5",
+    "text": "freeze these assets under Section 51A"
+   }
+  ]
+ },
+ {
+  "question": "What limits apply to small accounts opened without documents?",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "28",
+    "text": "shall not exceed ₹50,000 at any point"
+   },
+   {
+    "part": "Directions",
+    "paragraph": "28",
+    "text": "Rupees One Lakh in a year"
+   },
+   {
+    "part": "Directions",
+    "paragraph": "28",
+    "text": "operational initially for a period of twelve months"
+   }
+  ]
+ },
+ {
+  "question": "What is a suspicious transaction and how is it reported?",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "5",
+    "text": "reasonable ground of suspicion that it may involve proceeds"
+   },
+   {
+    "part": "Directions",
+    "paragraph": "50",
+    "text": "Suspicious Transaction Reports (STR)"
+   },
+   {
+    "part": "Directions",
+    "paragraph": "53",
+    "text": "robust software that generates alerts"
+   }
+  ]
+ },
+ {
+  "question": "How long are transaction records and customer identity records kept?",
+  "evidence": [
+   {
+    "part": "Directions",
+    "paragraph": "47",
+    "text": "at least five years from the date of transaction"
+   },
+   {
+    "part": "Directions",
+    "paragraph": "47",
+    "text": "at least five years after the business relationship has ended"
+   }
+  ]
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "question": "How often must KYC be updated for high-risk customers?",
+  "answer": "At least once in every two years, counted from the opening of the account or the last KYC updation."
+ },
+ {
+  "question": "How often must KYC be updated for medium-risk and low-risk customers?",
+  "answer": "At least once in every eight years for medium-risk customers and once in every 10 years for low-risk customers."
+ },
+ {
+  "question": "What is the loan limit for accounts opened with Aadhaar OTP e-KYC?",
+  "answer": "Only term loans may be sanctioned, and their aggregate amount shall not exceed ₹60,000 in a year."
+ },
+ {
+  "question": "Can we tell a customer their risk category?",
+  "answer": "No. The risk categorisation and the reasons for it must be kept confidential and not revealed to the customer, to avoid tipping off."
+ },
+ {
+  "question": "What are the rules for opening accounts of politically exposed persons?",
+  "answer": "Besides normal due diligence, the NBFC must have risk management systems to determine whether the customer or beneficial owner is a PEP, take reasonable measures to establish the source of funds or wealth, obtain senior management approval to open the account, and apply enhanced ongoing monitoring. Senior management approval is also needed to continue when an existing customer becomes a PEP. The rules also cover family members and close associates."
+ },
+ {
+  "question": "How long are transaction records and customer identity records kept?",
+  "answer": "Transaction records are kept for at least five years from the date of transaction. Identification records are kept for at least five years after the business relationship has ended."
+ },
+ {
+  "question": "How old can a utility bill be when used as address proof?",
+  "answer": "Not more than two months old."
+ },
+ {
+  "question": "What ownership share makes someone the beneficial owner of a company?",
+  "answer": "Ownership of or entitlement to more than 10 percent of the shares, capital or profits of the company."
+ },
+ {
+  "question": "Where must V-CIP recordings be stored?",
+  "answer": "In a system located in India."
+ },
+ {
+  "question": "How soon must KYC records be uploaded to CKYCR?",
+  "answer": "Within 10 days of commencement of an account-based relationship with the customer."
+ },
+ {
+  "question": "Can the Principal Officer also be the Designated Director?",
+  "answer": "No. The NBFC shall not nominate the Principal Officer as the Designated Director."
+ },
+ {
+  "question": "How often must the risk category of customers be reviewed?",
+  "answer": "At least once in every six months."
+ },
+ {
+  "question": "How many reminders must be sent before KYC is due?",
+  "answer": "At least three advance intimations before the due date, including at least one by letter."
+ },
+ {
+  "question": "What documents are needed to open a company account?",
+  "answer": "Certificate of incorporation; Memorandum and Articles of Association; PAN of the company; a Board resolution and power of attorney for those who transact on its behalf; identification documents of the beneficial owner, managers, officers or employees holding the attorney; names of persons in senior management; and the registered office and principal place of business, if different."
+ },
+ {
+  "question": "What documents does a partnership firm submit?",
+  "answer": "Registration certificate; partnership deed; PAN of the firm; identification documents of the beneficial owner, managers, officers or employees holding an attorney; names of all partners; and the address of the registered office and principal place of business, if different."
+ },
+ {
+  "question": "What limits apply to accounts opened without the normal documents?",
+  "answer": "The balance in all accounts together shall not exceed ₹50,000 at any time, the total credit shall not exceed Rupees One Lakh in a year, and the account is operational initially for twelve months, within which due diligence must be carried out."
+ },
+ {
+  "question": "What information must accompany a cross-border wire transfer?",
+  "answer": "The originator's name, account number, and address or national identity number or customer identification number or date and place of birth; and the beneficiary's name and account number. Without an account, a unique transaction reference number is needed."
+ },
+ {
+  "question": "What is a money mule?",
+  "answer": "A third party recruited by criminals so that they gain illegal access to accounts, which are used to launder the proceeds of fraud schemes such as phishing and identity theft."
+ },
+ {
+  "question": "Does the customer have to blink during video KYC?",
+  "answer": "No. Specific facial gestures such as blinking of eyes are not mandatory for the liveness check."
+ },
+ {
+  "question": "What balance and credit limits apply to deposit accounts opened with Aadhaar OTP e-KYC?",
+  "answer": "The aggregate balance of all deposit accounts shall not exceed Rupees One Lakh, and the aggregate of all credits in a financial year shall not exceed Rupees Two Lakh."
+ },
+ {
+  "question": "What is the interest rate on gold loans?",
+  "answer": ""
+ },
+ {
+  "question": "How many casual leaves do employees get per year?",
+  "answer": ""
+ },
+ {
+  "question": "Who is the current Governor of RBI?",
+  "answer": ""
+ },
+ {
+  "question": "What is the minimum salary needed to open an account?",
+  "answer": ""
+ }
+]

@@ -1,0 +1,48 @@
+[project]
+name = "nbfc-rag"
+version = "0.1.0"
+description = "Chat with PDF documents using agentic RAG, MCP and a local model"
+requires-python = ">=3.12"
+dependencies = [
+    "pymupdf",
+    "pymupdf4llm",
+    "torch",
+    "sentence-transformers",
+    "langchain-core",
+    "langchain-community",
+    "langchain-text-splitters",
+    "langchain-huggingface",
+    "langchain-chroma",
+    "rank-bm25",
+    "fastmcp",
+    "mcp<2",  # langchain-mcp-adapters does not support MCP 2 yet
+    "langchain-mcp-adapters",
+    "langgraph>=1.3.3",
+    "langchain>=1.7.0",
+    "langchain-ollama>=1.2.0",
+    "streamlit",
+    "httpx",
+    "langchain-openai>=1.8.10",
+]
+
+[dependency-groups]
+dev = ["pytest"]
+eval = [
+    "ragas>=0.4.4",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/nbfc_rag"]
+
+# CPU-only PyTorch: this machine has no NVIDIA GPU.
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
